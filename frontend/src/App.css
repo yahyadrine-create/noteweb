@@ -1,0 +1,204 @@
+.App {
+  min-height: 100vh;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eef2ff;
+  padding: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 440px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.12);
+  padding: 32px;
+}
+
+.heading {
+  margin: 0 0 24px;
+  font-size: 28px;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.label {
+  display: block;
+  margin-bottom: 8px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.button {
+  width: 100%;
+  border: none;
+  color: #ffffff;
+  background: #4338ca;
+  padding: 12px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.button:hover {
+  background: #3730a3;
+}
+
+.button-secondary {
+  width: auto;
+  min-width: 110px;
+  padding: 10px 16px;
+  background: #0f172a;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.helper-text {
+  color: #64748b;
+}
+
+.link {
+  color: #4338ca;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.error {
+  margin-bottom: 18px;
+  color: #b91c1c;
+}
+
+.note-view {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.note-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.note-form {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  margin-bottom: 24px;
+}
+
+.note-form .form-group {
+  margin-bottom: 18px;
+}
+
+.note-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.form-buttons .button {
+  flex: 1;
+}
+
+.button-cancel {
+  background: #64748b;
+}
+
+.button-cancel:hover {
+  background: #475569;
+}
+
+.note-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+  margin-bottom: 18px;
+}
+
+.note-header-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.note-header-card div:first-child {
+  flex: 1;
+}
+
+.note-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.button-icon {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 20px;
+  padding: 4px 8px;
+  color: #64748b;
+  transition: color 0.2s;
+}
+
+.button-icon:hover {
+  color: #334155;
+}
+
+.button-edit {
+  color: #4338ca;
+}
+
+.button-edit:hover {
+  color: #3730a3;
+}
+
+.button-delete {
+  color: #b91c1c;
+}
+
+.button-delete:hover {
+  color: #991b1b;
+}
+
+.note-title {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+.note-body {
+  margin: 0;
+  color: #475569;
+  line-height: 1.7;
+}
